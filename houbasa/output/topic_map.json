@@ -1,0 +1,2202 @@
+{
+  "metadata": {
+    "generated_at": "2025-12-12T19:00:06.584682",
+    "total_topics": 63,
+    "total_references": 74,
+    "total_ambiguities": 21,
+    "total_orphans": 1,
+    "root_topics": 16
+  },
+  "topics": {
+    "1": {
+      "id": "1",
+      "title": "AUTHORITY AND PURPOSE",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "1.1",
+        "1.2",
+        "1.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "1.1",
+        "1.2",
+        "1.3"
+      ],
+      "location": {
+        "char_start": 301,
+        "char_end": 336,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "1.1": {
+      "id": "1.1",
+      "title": "Statutory Authority",
+      "content_preview": "This Protocol is issued pursuant to the Global Financial Services Advisory Framework (GFSAF) and Presidential Proclamation 2096-012 establishing enhanced protections for investors with substantial ass",
+      "content_length": 222,
+      "parent_id": "1",
+      "children_ids": [],
+      "references_to": [
+        "1"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 336,
+        "char_end": 583,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "1.2": {
+      "id": "1.2",
+      "title": "Purpose",
+      "content_preview": "To establish comprehensive investor protection standards, disclosure requirements, and operational controls for financial activities involving Zone-C territories, assets, or advisors.",
+      "content_length": 183,
+      "parent_id": "1",
+      "children_ids": [],
+      "references_to": [
+        "1"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 583,
+        "char_end": 779,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "1.3": {
+      "id": "1.3",
+      "title": "Relationship to GFSAF",
+      "content_preview": "This Protocol supplements and does not replace requirements under GFSAF. Where requirements conflict, the more stringent provision applies.\n________________",
+      "content_length": 156,
+      "parent_id": "1",
+      "children_ids": [],
+      "references_to": [
+        "1"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 779,
+        "char_end": 962,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "2": {
+      "id": "2",
+      "title": "SCOPE AND APPLICABILITY",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "2.1",
+        "2.2",
+        "2.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "3.1",
+        "2.1",
+        "2.2",
+        "2.3"
+      ],
+      "location": {
+        "char_start": 962,
+        "char_end": 999,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "2.1": {
+      "id": "2.1",
+      "title": "Covered Entities",
+      "content_preview": "This Protocol applies to:\na. All Zone-C Advisors as defined in GFSAF Topic 1.2(d)\nb. Financial Institutions with Zone-C clients\nc. Financial Institutions with 20+ years of operation serving Zone-C mar",
+      "content_length": 259,
+      "parent_id": "2",
+      "children_ids": [],
+      "references_to": [
+        "1.2(d)",
+        "2"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 999,
+        "char_end": 1280,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "2.2": {
+      "id": "2.2",
+      "title": "Zone-C Client Definition",
+      "content_preview": "A \"Zone-C Client\" means any investor who:\na. Is domiciled in Zone-C\nb. Holds assets located in Zone-C exceeding $500,000\nc. Engages in regular transactions involving Zone-C Advisors\nd. Maintains subst",
+      "content_length": 241,
+      "parent_id": "2",
+      "children_ids": [],
+      "references_to": [
+        "8",
+        "2"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 1280,
+        "char_end": 1551,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "2.3": {
+      "id": "2.3",
+      "title": "Exemptions",
+      "content_preview": "See Section 7 for available exemptions. Note that Section 8(a) exempts certain investors from Section 12 requirements, but Section 12(f) states that Section 8(a) exemption doesn't apply to subsection ",
+      "content_length": 223,
+      "parent_id": "2",
+      "children_ids": [],
+      "references_to": [
+        "12",
+        "7",
+        "2"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 1551,
+        "char_end": 1790,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "3": {
+      "id": "3",
+      "title": "ENHANCED REGISTRATION REQUIREMENTS",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "3.1",
+        "3.2",
+        "3.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "3.1",
+        "3.2",
+        "3.3"
+      ],
+      "location": {
+        "char_start": 1790,
+        "char_end": 1838,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "3.1": {
+      "id": "3.1",
+      "title": "Zone-C Advisor Registration",
+      "content_preview": "In addition to GFSAF Topic 2 requirements, Zone-C Advisors must:\na. Complete specialized Zone-C Markets training (40 hours)\nb. Pass Zone-C Advisor Examination (minimum 80% score)\nc. Maintain additiona",
+      "content_length": 265,
+      "parent_id": "3",
+      "children_ids": [],
+      "references_to": [
+        "5",
+        "2",
+        "3"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 1838,
+        "char_end": 2136,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "3.2": {
+      "id": "3.2",
+      "title": "Multi-Zone Operations",
+      "content_preview": "Financial Institutions operating in Zone-C and other zones must:\na. Designate separate Zone-C compliance officer\nb. Maintain separate books and records per Section 11\nc. File Zone-C Supplement to Form",
+      "content_length": 277,
+      "parent_id": "3",
+      "children_ids": [],
+      "references_to": [
+        "11",
+        "3"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 2136,
+        "char_end": 2440,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "3.3": {
+      "id": "3.3",
+      "title": "Registration Renewal",
+      "content_preview": "Zone-C registrations expire:\na. Annually on June 30th\nb. Upon termination of Presidential Certification (see Section 12)\nc. Upon revocation for cause\nd. If insurance lapses per Section 5\n_____________",
+      "content_length": 203,
+      "parent_id": "3",
+      "children_ids": [],
+      "references_to": [
+        "5",
+        "12",
+        "3"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 2440,
+        "char_end": 2669,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "4": {
+      "id": "4",
+      "title": "ENHANCED DISCLOSURE OBLIGATIONS",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "location": {
+        "char_start": 2669,
+        "char_end": 2714,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "4.1": {
+      "id": "4.1",
+      "title": "Zone-C Risk Disclosure",
+      "content_preview": "Before accepting Zone-C Clients, provide written disclosure of:\na. Political and economic risks specific to Zone-C\nb. Currency exchange risks and controls\nc. Repatriation restrictions, if any\nd. Regul",
+      "content_length": 288,
+      "parent_id": "4",
+      "children_ids": [],
+      "references_to": [
+        "27",
+        "4"
+      ],
+      "referenced_by": [
+        "7.1"
+      ],
+      "location": {
+        "char_start": 2714,
+        "char_end": 3030,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "4.2": {
+      "id": "4.2",
+      "title": "Ownership Transparency",
+      "content_preview": "For all Zone-C Advisors and investment vehicles:\na. Disclose all beneficial owners per GFSAF Topic 31\nb. Include Zone-C Advisors' affiliations and relationships\nc. Identify any government ownership in",
+      "content_length": 239,
+      "parent_id": "4",
+      "children_ids": [],
+      "references_to": [
+        "31",
+        "4"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 3030,
+        "char_end": 3297,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "4.3": {
+      "id": "4.3",
+      "title": "Performance Reporting",
+      "content_preview": "Zone-C Client performance reports must include:\na. Returns in both local and investor's base currency\nb. Zone-C-specific risk metrics\nc. Comparison to Zone-C benchmark indices\nd. Currency hedging effe",
+      "content_length": 235,
+      "parent_id": "4",
+      "children_ids": [],
+      "references_to": [
+        "4"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 3297,
+        "char_end": 3559,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "5": {
+      "id": "5",
+      "title": "INSURANCE AND CAPITAL REQUIREMENTS",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "5.1",
+        "5.2",
+        "5.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "3.1",
+        "3.3",
+        "5.1",
+        "5.2",
+        "5.3"
+      ],
+      "location": {
+        "char_start": 3559,
+        "char_end": 3607,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "5.1": {
+      "id": "5.1",
+      "title": "Enhanced Professional Liability",
+      "content_preview": "Zone-C Advisors must maintain:\na. Minimum $5 million per occurrence coverage\nb. Aggregate $10 million annual coverage\nc. Coverage specifically including Zone-C operations\nd. Policy issued by insurer r",
+      "content_length": 217,
+      "parent_id": "5",
+      "children_ids": [],
+      "references_to": [
+        "5"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 3607,
+        "char_end": 3861,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "5.2": {
+      "id": "5.2",
+      "title": "Capital Requirements",
+      "content_preview": "Financial Institutions with Zone-C operations must maintain:\na. Minimum net capital of $500,000, OR\nb. Bonded for $1 million\nc. Capital must be held in unrestricted accounts\nd. Quarterly certification",
+      "content_length": 220,
+      "parent_id": "5",
+      "children_ids": [],
+      "references_to": [
+        "5"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 3861,
+        "char_end": 4107,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "5.3": {
+      "id": "5.3",
+      "title": "Fidelity Bond for Zone-C Assets",
+      "content_preview": "When holding custody of Zone-C Client assets:\na. Minimum bond $500,000 or 5% of Zone-C AUM (whichever greater)\nb. Bond must specifically cover Zone-C operations\nc. Claims procedures disclosed to clien",
+      "content_length": 219,
+      "parent_id": "5",
+      "children_ids": [],
+      "references_to": [
+        "5"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 4107,
+        "char_end": 4363,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "6": {
+      "id": "6",
+      "title": "TRANSACTION RESTRICTIONS AND MONITORING",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "6.1",
+        "6.2",
+        "6.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "6.1",
+        "6.2",
+        "6.3"
+      ],
+      "location": {
+        "char_start": 4363,
+        "char_end": 4416,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "6.1": {
+      "id": "6.1",
+      "title": "Pre-Transaction Approval",
+      "content_preview": "Certain transactions require pre-approval from compliance officer:\na. Single transactions exceeding $100,000\nb. Transactions with Zone-C Advisors\nc. Transfers to/from Zone-C accounts\nd. Investments in",
+      "content_length": 226,
+      "parent_id": "6",
+      "children_ids": [],
+      "references_to": [
+        "6"
+      ],
+      "referenced_by": [
+        "11.2"
+      ],
+      "location": {
+        "char_start": 4416,
+        "char_end": 4672,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "6.2": {
+      "id": "6.2",
+      "title": "Prohibited Transactions",
+      "content_preview": "Zone-C Advisors shall not:\na. Execute transactions with sanctioned Zone-C entities\nb. Commingle Zone-C and non-Zone-C client assets\nc. Use Zone-C client assets for firm purposes\nd. Execute transaction",
+      "content_length": 243,
+      "parent_id": "6",
+      "children_ids": [],
+      "references_to": [
+        "6"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 4672,
+        "char_end": 4944,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "6.3": {
+      "id": "6.3",
+      "title": "Transaction Monitoring",
+      "content_preview": "Real-time monitoring systems must flag:\na. Unusual transaction patterns\nb. Rapid asset movements\nc. Transactions near regulatory limits\nd. Transactions with high-risk counterparties\n________________",
+      "content_length": 198,
+      "parent_id": "6",
+      "children_ids": [],
+      "references_to": [
+        "6"
+      ],
+      "referenced_by": [
+        "7.1",
+        "10.4"
+      ],
+      "location": {
+        "char_start": 4944,
+        "char_end": 5170,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "7": {
+      "id": "7",
+      "title": "EXEMPTIONS AND WAIVERS",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "7.1",
+        "7.2",
+        "7.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "2.3",
+        "7.1",
+        "7.2",
+        "7.3"
+      ],
+      "location": {
+        "char_start": 5170,
+        "char_end": 5206,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "7.1": {
+      "id": "7.1",
+      "title": "Small Investor Exemption",
+      "content_preview": "Investors with Zone-C assets below $100,000 may be exempt from:\na. Enhanced disclosure requirements of Section 4.1\nb. Certain reporting requirements of Section 9\nc. Specific monitoring under Section 6",
+      "content_length": 202,
+      "parent_id": "7",
+      "children_ids": [],
+      "references_to": [
+        "4.1",
+        "9",
+        "6.3",
+        "7"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 5206,
+        "char_end": 5438,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "7.2": {
+      "id": "7.2",
+      "title": "Institutional Investor Exemption",
+      "content_preview": "Qualified Institutional Investors may seek exemption from:\na. Risk disclosure requirements (if signed waiver obtained)\nb. Certain concentration limits in Section 10\nc. Frequency of reporting in Sectio",
+      "content_length": 203,
+      "parent_id": "7",
+      "children_ids": [],
+      "references_to": [
+        "10",
+        "9",
+        "7"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 5438,
+        "char_end": 5679,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "7.3": {
+      "id": "7.3",
+      "title": "Application Process",
+      "content_preview": "To request exemption:\na. File Form ZC-EX with IFOC Zone-C Division\nb. Provide justification for exemption request\nc. Demonstrate alternative controls in place\nd. Receive written approval before relyin",
+      "content_length": 231,
+      "parent_id": "7",
+      "children_ids": [],
+      "references_to": [
+        "7"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 5679,
+        "char_end": 5935,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "8": {
+      "id": "8",
+      "title": "SPECIAL INVESTOR PROTECTIONS",
+      "content_preview": "8(a) Benefit X Eligibility\nStudents with 20+ years of investing experience in Zone-C markets are entitled to Benefit X, which includes:\na. Reduced transaction fees (maximum 1% vs standard 2%)\nb. Prior",
+      "content_length": 994,
+      "parent_id": null,
+      "children_ids": [],
+      "references_to": [
+        "12",
+        "27"
+      ],
+      "referenced_by": [
+        "2.2",
+        "12.3"
+      ],
+      "location": {
+        "char_start": 5935,
+        "char_end": 6972,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "9": {
+      "id": "9",
+      "title": "REPORTING REQUIREMENTS",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "9.1",
+        "9.2",
+        "9.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "7.1",
+        "7.2",
+        "9.1",
+        "9.2",
+        "9.3"
+      ],
+      "location": {
+        "char_start": 6972,
+        "char_end": 7008,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "9.1": {
+      "id": "9.1",
+      "title": "Quarterly Zone-C Reports",
+      "content_preview": "Financial Institutions must file:\na. Form ZC-Q within 30 days of quarter end\nb. Summary of Zone-C client activity\nc. Changes in Zone-C Advisor relationships\nd. Material incidents or violations",
+      "content_length": 192,
+      "parent_id": "9",
+      "children_ids": [],
+      "references_to": [
+        "9"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 7008,
+        "char_end": 7230,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "9.2": {
+      "id": "9.2",
+      "title": "Annual Certifications",
+      "content_preview": "Zone-C Advisors must annually certify:\na. Compliance with all Protocol requirements\nb. Accuracy of disclosures\nc. Adequacy of internal controls\nd. No material unreported violations",
+      "content_length": 180,
+      "parent_id": "9",
+      "children_ids": [],
+      "references_to": [
+        "9"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 7230,
+        "char_end": 7437,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "9.3": {
+      "id": "9.3",
+      "title": "Event Reporting",
+      "content_preview": "Immediate reporting required for:\na. Loss of Zone-C Advisor status\nb. Regulatory actions by Zone-C authorities\nc. Significant client complaints (>$25,000)\nd. Cybersecurity incidents affecting Zone-C c",
+      "content_length": 223,
+      "parent_id": "9",
+      "children_ids": [],
+      "references_to": [
+        "9"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 7437,
+        "char_end": 7681,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "10": {
+      "id": "10",
+      "title": "CONCENTRATION AND DIVERSIFICATION LIMITS",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "10.1",
+        "10.2",
+        "10.3",
+        "10.4"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "7.2",
+        "10.1",
+        "10.2",
+        "10.3",
+        "10.4"
+      ],
+      "location": {
+        "char_start": 7681,
+        "char_end": 7736,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "10.1": {
+      "id": "10.1",
+      "title": "Geographic Concentration",
+      "content_preview": "For Zone-C Clients, maximum portfolio allocation to Zone-C assets:\na. 40% for diversified portfolios\nb. 60% for Zone-C focused strategies (with written consent)\nc. 75% for institutional investors with",
+      "content_length": 252,
+      "parent_id": "10",
+      "children_ids": [],
+      "references_to": [
+        "10.4",
+        "10"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 7736,
+        "char_end": 8019,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "10.2": {
+      "id": "10.2",
+      "title": "Single Issuer Limits",
+      "content_preview": "No single Zone-C issuer may exceed:\na. 10% of client's Zone-C allocation\nb. 15% with written acknowledgment of concentration risk\nc. 25% for institutional investors with exemption",
+      "content_length": 179,
+      "parent_id": "10",
+      "children_ids": [],
+      "references_to": [
+        "10"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 8019,
+        "char_end": 8225,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "10.3": {
+      "id": "10.3",
+      "title": "Counterparty Exposure",
+      "content_preview": "Maximum exposure to any single Zone-C financial counterparty:\na. 20% of client's Zone-C assets\nb. 30% if counterparty maintains minimum credit rating\nc. Reduced limits during periods of market stress ",
+      "content_length": 216,
+      "parent_id": "10",
+      "children_ids": [],
+      "references_to": [
+        "10.4",
+        "10"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 8225,
+        "char_end": 8469,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "10.4": {
+      "id": "10.4",
+      "title": "Dynamic Limits During Stress Periods",
+      "content_preview": "When Zone-C Volatility Index exceeds 30:\na. All concentration limits reduced by 25%\nb. New investments in Zone-C require compliance officer approval\nc. Enhanced monitoring per Section 6.3 activated\nd.",
+      "content_length": 259,
+      "parent_id": "10",
+      "children_ids": [],
+      "references_to": [
+        "6.3",
+        "10"
+      ],
+      "referenced_by": [
+        "10.1",
+        "10.3"
+      ],
+      "location": {
+        "char_start": 8469,
+        "char_end": 8771,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "11": {
+      "id": "11",
+      "title": "BOOKS AND RECORDS",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "11.1",
+        "11.2",
+        "11.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "3.2",
+        "13.2",
+        "11.1",
+        "11.2",
+        "11.3"
+      ],
+      "location": {
+        "char_start": 8771,
+        "char_end": 8803,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "11.1": {
+      "id": "11.1",
+      "title": "Separate Recordkeeping",
+      "content_preview": "Zone-C operations require:\na. Separate ledgers for Zone-C transactions\nb. Distinct client account coding\nc. Independent reconciliation processes\nd. Segregated document storage",
+      "content_length": 175,
+      "parent_id": "11",
+      "children_ids": [],
+      "references_to": [
+        "11"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 8803,
+        "char_end": 9007,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "11.2": {
+      "id": "11.2",
+      "title": "Enhanced Documentation",
+      "content_preview": "Maintain records of:\na. All Zone-C Advisor communications\nb. Transaction pre-approvals per Section 6.1\nc. Exemption applications and approvals\nd. Benefit X eligibility determinations",
+      "content_length": 182,
+      "parent_id": "11",
+      "children_ids": [],
+      "references_to": [
+        "6.1",
+        "11"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 9007,
+        "char_end": 9218,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "11.3": {
+      "id": "11.3",
+      "title": "Retention Periods",
+      "content_preview": "Zone-C records must be retained:\na. Minimum 10 years (vs 7 years under GFSAF Topic 20)\nb. Indefinitely for Benefit X applications\nc. Indefinitely for exemption approvals\nd. Per IFOC directive for spec",
+      "content_length": 229,
+      "parent_id": "11",
+      "children_ids": [],
+      "references_to": [
+        "20",
+        "11"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 9218,
+        "char_end": 9471,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "12": {
+      "id": "12",
+      "title": "PRESIDENTIAL CERTIFICATION REQUIREMENTS",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "12.1",
+        "12.2",
+        "12.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "2.3",
+        "3.3",
+        "8",
+        "12.3",
+        "12.1",
+        "12.2"
+      ],
+      "location": {
+        "char_start": 9471,
+        "char_end": 9525,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "12.1": {
+      "id": "12.1",
+      "title": "Effective Date Dependency",
+      "content_preview": "This Protocol's effectiveness is contingent upon Presidential Certification per Proclamation 2096-012. Specifically:\na. Protocol effective 45 days after Presidential Certification\nb. If certification ",
+      "content_length": 364,
+      "parent_id": "12",
+      "children_ids": [],
+      "references_to": [
+        "12"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 9525,
+        "char_end": 9921,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "12.2": {
+      "id": "12.2",
+      "title": "Certification Monitoring",
+      "content_preview": "IFOC shall:\na. Monitor status of Presidential Certification\nb. Notify all registrants upon certification\nc. Publish effective date on IFOC website\nd. Accept compliance plans prior to effectiveness",
+      "content_length": 196,
+      "parent_id": "12",
+      "children_ids": [],
+      "references_to": [
+        "12"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 9921,
+        "char_end": 10148,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "12.3": {
+      "id": "12.3",
+      "title": "Pre-Certification Activities",
+      "content_preview": "Before Presidential Certification:\na. Registrations may be submitted\nb. Training may be completed\nc. Insurance may be arranged\nd. No enforcement actions for non-compliance\n12(f) Section 8(a) Exemption",
+      "content_length": 1014,
+      "parent_id": "12",
+      "children_ids": [],
+      "references_to": [
+        "8(a)",
+        "12",
+        "8"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 10148,
+        "char_end": 11197,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "13": {
+      "id": "13",
+      "title": "CUSTODY AND SAFEKEEPING",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "13.1",
+        "13.2",
+        "13.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "13.1",
+        "13.2",
+        "13.3"
+      ],
+      "location": {
+        "char_start": 11197,
+        "char_end": 11235,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "13.1": {
+      "id": "13.1",
+      "title": "Qualified Custodians",
+      "content_preview": "Zone-C Client assets must be held by:\na. Custodians approved for Zone-C operations\nb. Meeting minimum capital requirements\nc. Subject to regular Zone-C regulatory examinations\nd. Maintaining segregate",
+      "content_length": 220,
+      "parent_id": "13",
+      "children_ids": [],
+      "references_to": [
+        "13"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 11235,
+        "char_end": 11482,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "13.2": {
+      "id": "13.2",
+      "title": "Account Statements",
+      "content_preview": "Zone-C Clients must receive:\na. Monthly statements (vs quarterly under GFSAF Topic 11)\nb. Real-time online access to accounts\nc. Transaction confirmations within 24 hours\nd. Annual independent verific",
+      "content_length": 217,
+      "parent_id": "13",
+      "children_ids": [],
+      "references_to": [
+        "11",
+        "13"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 11482,
+        "char_end": 11724,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "13.3": {
+      "id": "13.3",
+      "title": "Custody Agreement Terms",
+      "content_preview": "Custody agreements must include:\na. Explicit Zone-C asset identification\nb. Repatriation procedures\nc. Currency conversion protocols\nd. Dispute resolution mechanisms\n________________",
+      "content_length": 182,
+      "parent_id": "13",
+      "children_ids": [],
+      "references_to": [
+        "13"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 11724,
+        "char_end": 11936,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "14": {
+      "id": "14",
+      "title": "CONFLICTS OF INTEREST - ZONE-C SPECIFIC",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "14.1",
+        "14.2",
+        "14.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "14.1",
+        "14.2",
+        "14.3"
+      ],
+      "location": {
+        "char_start": 11936,
+        "char_end": 11990,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "14.1": {
+      "id": "14.1",
+      "title": "Zone-C Advisor Conflicts",
+      "content_preview": "Must disclose and manage:\na. Personal investments in Zone-C\nb. Relationships with Zone-C financial institutions\nc. Compensation from Zone-C entities\nd. Family members employed in Zone-C financial sect",
+      "content_length": 202,
+      "parent_id": "14",
+      "children_ids": [],
+      "references_to": [
+        "14"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 11990,
+        "char_end": 12223,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "14.2": {
+      "id": "14.2",
+      "title": "Cross-Border Conflicts",
+      "content_preview": "When advising on Zone-C and other markets:\na. Disclose any preferential treatment of Zone-C investments\nb. Explain currency hedging strategies\nc. Identify any Zone-C government connections\nd. Provide ",
+      "content_length": 226,
+      "parent_id": "14",
+      "children_ids": [],
+      "references_to": [
+        "14"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 12223,
+        "char_end": 12478,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "14.3": {
+      "id": "14.3",
+      "title": "Proprietary Product Restrictions",
+      "content_preview": "Zone-C Advisors may not recommend proprietary Zone-C products unless:\na. Disclosed as proprietary\nb. Compared to non-proprietary alternatives\nc. Client acknowledges potential conflict\nd. Recommendatio",
+      "content_length": 239,
+      "parent_id": "14",
+      "children_ids": [],
+      "references_to": [
+        "14"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 12478,
+        "char_end": 12756,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "15": {
+      "id": "15",
+      "title": "EXAMINATIONS AND ENFORCEMENT",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "15.1",
+        "15.2",
+        "15.3",
+        "15.4"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "15.1",
+        "15.2",
+        "15.3",
+        "15.4"
+      ],
+      "location": {
+        "char_start": 12756,
+        "char_end": 12799,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "15.1": {
+      "id": "15.1",
+      "title": "Examination Frequency",
+      "content_preview": "Zone-C Advisors subject to:\na. Annual examinations by IFOC\nb. Surprise examinations without notice\nc. Coordinated examinations with Zone-C regulators\nd. Special examinations upon complaint or trigger ",
+      "content_length": 205,
+      "parent_id": "15",
+      "children_ids": [],
+      "references_to": [
+        "15"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 12799,
+        "char_end": 13032,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "15.2": {
+      "id": "15.2",
+      "title": "Examination Scope",
+      "content_preview": "Examinations include review of:\na. Compliance with this Protocol\nb. GFSAF Topic compliance\nc. Accuracy of disclosures\nd. Client file reviews (minimum 20% sample)\ne. Transaction testing",
+      "content_length": 184,
+      "parent_id": "15",
+      "children_ids": [],
+      "references_to": [
+        "15"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 13032,
+        "char_end": 13240,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "15.3": {
+      "id": "15.3",
+      "title": "Penalties for Violations",
+      "content_preview": "Violations may result in:\na. Monetary penalties up to $1 million per violation\nb. Suspension of Zone-C Advisor status\nc. Mandatory remediation and monitoring\nd. Referral for criminal prosecution if wa",
+      "content_length": 207,
+      "parent_id": "15",
+      "children_ids": [],
+      "references_to": [
+        "15"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 13240,
+        "char_end": 13478,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "15.4": {
+      "id": "15.4",
+      "title": "Escalating Penalties",
+      "content_preview": "Repeat violations subject to:\na. Double penalties for second violation within 3 years\nb. Triple penalties for third violation\nc. Permanent bar for fourth violation\nd. Enhanced monitoring for all viola",
+      "content_length": 222,
+      "parent_id": "15",
+      "children_ids": [],
+      "references_to": [
+        "15"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 13478,
+        "char_end": 13727,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "16": {
+      "id": "16",
+      "title": "CROSS-BORDER COOPERATION",
+      "content_preview": "",
+      "content_length": 0,
+      "parent_id": null,
+      "children_ids": [
+        "16.1",
+        "16.2",
+        "16.3"
+      ],
+      "references_to": [],
+      "referenced_by": [
+        "16.1",
+        "16.2",
+        "16.3"
+      ],
+      "location": {
+        "char_start": 13727,
+        "char_end": 13766,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "section"
+      }
+    },
+    "16.1": {
+      "id": "16.1",
+      "title": "Information Sharing",
+      "content_preview": "IFOC may share information with:\na. Zone-C regulatory authorities\nb. Other international regulators\nc. Law enforcement agencies\nd. Self-regulatory organizations",
+      "content_length": 160,
+      "parent_id": "16",
+      "children_ids": [],
+      "references_to": [
+        "16"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 13766,
+        "char_end": 13952,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "16.2": {
+      "id": "16.2",
+      "title": "Mutual Recognition",
+      "content_preview": "Zone-C Advisor status may be recognized in other jurisdictions if:\na. Reciprocal agreement exists\nb. Substantially equivalent standards maintained\nc. Information sharing protocols established\nd. IFOC ",
+      "content_length": 227,
+      "parent_id": "16",
+      "children_ids": [],
+      "references_to": [
+        "16"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 13952,
+        "char_end": 14204,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    },
+    "16.3": {
+      "id": "16.3",
+      "title": "Enforcement Cooperation",
+      "content_preview": "IFOC shall cooperate with Zone-C authorities in:\na. Joint investigations\nb. Enforcement actions\nc. Asset freezes and repatriation\nd. Sanctions implementation\n________________\n\n\nAPPENDIX A: ZONE-C ADVI",
+      "content_length": 242,
+      "parent_id": "16",
+      "children_ids": [],
+      "references_to": [
+        "16"
+      ],
+      "referenced_by": [],
+      "location": {
+        "char_start": 14204,
+        "char_end": 14476,
+        "page": null
+      },
+      "metadata": {
+        "pattern_type": "decimal"
+      }
+    }
+  },
+  "references": [
+    {
+      "source": "2.1",
+      "target": "1.2(d)",
+      "type": "cross_reference",
+      "context": "Covered Entities This Protocol applies to: a. All Zone-C Advisors as defined in GFSAF Topic 1.2(d) b. Financial Institutions with Zone-C clients c. Financial Institutions with 20+ years of operation"
+    },
+    {
+      "source": "2.2",
+      "target": "8",
+      "type": "cross_reference",
+      "context": "ges in regular transactions involving Zone-C Advisors d. Maintains substantial operations in Zone-C per Section 8"
+    },
+    {
+      "source": "2.3",
+      "target": "12",
+      "type": "cross_reference",
+      "context": "Exemptions See Section 7 for available exemptions. Note that Section 8(a) exempts certain investors from Section 12 requirements, but Section 12(f) states that Section 8(a) exemption doesn't apply to subsection 12(f"
+    },
+    {
+      "source": "2.3",
+      "target": "7",
+      "type": "see_also",
+      "context": "Exemptions See Section 7 for available exemptions. Note that Section 8(a) exempts certain investors from Section 12 requirem"
+    },
+    {
+      "source": "3.1",
+      "target": "5",
+      "type": "cross_reference",
+      "context": "(40 hours) b. Pass Zone-C Advisor Examination (minimum 80% score) c. Maintain additional insurance per Section 5 d. Submit to enhanced background checks"
+    },
+    {
+      "source": "3.1",
+      "target": "2",
+      "type": "cross_reference",
+      "context": "Zone-C Advisor Registration In addition to GFSAF Topic 2 requirements, Zone-C Advisors must: a. Complete specialized Zone-C Markets training (40 hours) b. Pass Zone-C Ad"
+    },
+    {
+      "source": "3.2",
+      "target": "11",
+      "type": "cross_reference",
+      "context": "zones must: a. Designate separate Zone-C compliance officer b. Maintain separate books and records per Section 11 c. File Zone-C Supplement to Form ADV (Form ADV-ZC) d. Update registrations within 30 days of mater"
+    },
+    {
+      "source": "3.3",
+      "target": "5",
+      "type": "cross_reference",
+      "context": "of Presidential Certification (see Section 12) c. Upon revocation for cause d. If insurance lapses per Section 5 ________________"
+    },
+    {
+      "source": "3.3",
+      "target": "12",
+      "type": "see_also",
+      "context": "C registrations expire: a. Annually on June 30th b. Upon termination of Presidential Certification (see Section 12) c. Upon revocation for cause d. If insurance lapses per Section 5 ________________"
+    },
+    {
+      "source": "4.1",
+      "target": "27",
+      "type": "cross_reference",
+      "context": "restrictions, if any d. Regulatory framework differences e. Benefit X availability and limitations per GFSAF Topic 27"
+    },
+    {
+      "source": "4.2",
+      "target": "31",
+      "type": "cross_reference",
+      "context": "hip Transparency For all Zone-C Advisors and investment vehicles: a. Disclose all beneficial owners per GFSAF Topic 31 b. Include Zone-C Advisors' affiliations and relationships c. Identify any government ownership int"
+    },
+    {
+      "source": "7.1",
+      "target": "4.1",
+      "type": "cross_reference",
+      "context": "Investors with Zone-C assets below $100,000 may be exempt from: a. Enhanced disclosure requirements of Section 4.1 b. Certain reporting requirements of Section 9 c. Specific monitoring under Section 6.3"
+    },
+    {
+      "source": "7.1",
+      "target": "9",
+      "type": "cross_reference",
+      "context": "e exempt from: a. Enhanced disclosure requirements of Section 4.1 b. Certain reporting requirements of Section 9 c. Specific monitoring under Section 6.3"
+    },
+    {
+      "source": "7.1",
+      "target": "6.3",
+      "type": "cross_reference",
+      "context": "e requirements of Section 4.1 b. Certain reporting requirements of Section 9 c. Specific monitoring under Section 6.3"
+    },
+    {
+      "source": "7.2",
+      "target": "10",
+      "type": "cross_reference",
+      "context": "n from: a. Risk disclosure requirements (if signed waiver obtained) b. Certain concentration limits in Section 10 c. Frequency of reporting in Section 9"
+    },
+    {
+      "source": "7.2",
+      "target": "9",
+      "type": "cross_reference",
+      "context": "(if signed waiver obtained) b. Certain concentration limits in Section 10 c. Frequency of reporting in Section 9"
+    },
+    {
+      "source": "8",
+      "target": "12",
+      "type": "cross_reference",
+      "context": "ent opportunities c. Enhanced customer service and reporting d. Exemption from certain restrictions in Section 12 Note: Per GFSAF Topic 27, Benefit X is optional for all Students in general markets, but mandatory"
+    },
+    {
+      "source": "8",
+      "target": "27",
+      "type": "cross_reference",
+      "context": "Enhanced customer service and reporting d. Exemption from certain restrictions in Section 12 Note: Per GFSAF Topic 27, Benefit X is optional for all Students in general markets, but mandatory for Zone-C operations. 8("
+    },
+    {
+      "source": "10.1",
+      "target": "10.4",
+      "type": "cross_reference",
+      "context": "s (with written consent) c. 75% for institutional investors with exemption d. Subject to adjustment per Section 10.4"
+    },
+    {
+      "source": "10.3",
+      "target": "10.4",
+      "type": "cross_reference",
+      "context": "% if counterparty maintains minimum credit rating c. Reduced limits during periods of market stress per Section 10.4"
+    },
+    {
+      "source": "10.4",
+      "target": "6.3",
+      "type": "cross_reference",
+      "context": "uced by 25% b. New investments in Zone-C require compliance officer approval c. Enhanced monitoring per Section 6.3 activated d. Additional client communications required ________________"
+    },
+    {
+      "source": "11.2",
+      "target": "6.1",
+      "type": "cross_reference",
+      "context": "ocumentation Maintain records of: a. All Zone-C Advisor communications b. Transaction pre-approvals per Section 6.1 c. Exemption applications and approvals d. Benefit X eligibility determinations"
+    },
+    {
+      "source": "11.3",
+      "target": "20",
+      "type": "cross_reference",
+      "context": "Retention Periods Zone-C records must be retained: a. Minimum 10 years (vs 7 years under GFSAF Topic 20) b. Indefinitely for Benefit X applications c. Indefinitely for exemption approvals d. Per IFOC dir"
+    },
+    {
+      "source": "12.3",
+      "target": "8(a)",
+      "type": "cross_reference",
+      "context": "mpliance 12(f) Section 8(a) Exemption Limitation Notwithstanding the Benefit X exemption provisions in Section 8(a), the exemption does NOT apply to subsection 12(f) requirements below: 12(f)(i) Presidential Certifi"
+    },
+    {
+      "source": "12.3",
+      "target": "12",
+      "type": "backward",
+      "context": "le supplemental reports within 45 days of certification d. Comply with Section 12 even if otherwise exempt 12(f)(ii) Exemption Limitations Notice Financial Institutions must notify all Benefit X recipients tha"
+    },
+    {
+      "source": "12.3",
+      "target": "8",
+      "type": "cross_reference",
+      "context": "requirements below: 12(f)(i) Presidential Certification Monitoring All investors claiming Benefit X under Section 8(a) must: a. Actively monitor Presidential Certification status b. Adjust strategies upon certificat"
+    },
+    {
+      "source": "13.2",
+      "target": "11",
+      "type": "cross_reference",
+      "context": "Account Statements Zone-C Clients must receive: a. Monthly statements (vs quarterly under GFSAF Topic 11) b. Real-time online access to accounts c. Transaction confirmations within 24 hours d. Annual inde"
+    },
+    {
+      "source": "1.1",
+      "target": "1",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "1.2",
+      "target": "1",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "1.3",
+      "target": "1",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "2.1",
+      "target": "2",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "2.2",
+      "target": "2",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "2.3",
+      "target": "2",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "3.1",
+      "target": "3",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "3.2",
+      "target": "3",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "3.3",
+      "target": "3",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "4.1",
+      "target": "4",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "4.2",
+      "target": "4",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "4.3",
+      "target": "4",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "5.1",
+      "target": "5",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "5.2",
+      "target": "5",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "5.3",
+      "target": "5",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "6.1",
+      "target": "6",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "6.2",
+      "target": "6",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "6.3",
+      "target": "6",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "7.1",
+      "target": "7",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "7.2",
+      "target": "7",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "7.3",
+      "target": "7",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "9.1",
+      "target": "9",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "9.2",
+      "target": "9",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "9.3",
+      "target": "9",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "10.1",
+      "target": "10",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "10.2",
+      "target": "10",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "10.3",
+      "target": "10",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "10.4",
+      "target": "10",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "11.1",
+      "target": "11",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "11.2",
+      "target": "11",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "11.3",
+      "target": "11",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "12.1",
+      "target": "12",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "12.2",
+      "target": "12",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "12.3",
+      "target": "12",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "13.1",
+      "target": "13",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "13.2",
+      "target": "13",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "13.3",
+      "target": "13",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "14.1",
+      "target": "14",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "14.2",
+      "target": "14",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "14.3",
+      "target": "14",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "15.1",
+      "target": "15",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "15.2",
+      "target": "15",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "15.3",
+      "target": "15",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "15.4",
+      "target": "15",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "16.1",
+      "target": "16",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "16.2",
+      "target": "16",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    },
+    {
+      "source": "16.3",
+      "target": "16",
+      "type": "parent_child",
+      "context": "Hierarchical relationship"
+    }
+  ],
+  "hierarchy": {
+    "1": {
+      "id": "1",
+      "title": "AUTHORITY AND PURPOSE",
+      "children": [
+        {
+          "id": "1.1",
+          "title": "Statutory Authority",
+          "children": []
+        },
+        {
+          "id": "1.2",
+          "title": "Purpose",
+          "children": []
+        },
+        {
+          "id": "1.3",
+          "title": "Relationship to GFSAF",
+          "children": []
+        }
+      ]
+    },
+    "2": {
+      "id": "2",
+      "title": "SCOPE AND APPLICABILITY",
+      "children": [
+        {
+          "id": "2.1",
+          "title": "Covered Entities",
+          "children": []
+        },
+        {
+          "id": "2.2",
+          "title": "Zone-C Client Definition",
+          "children": []
+        },
+        {
+          "id": "2.3",
+          "title": "Exemptions",
+          "children": []
+        }
+      ]
+    },
+    "3": {
+      "id": "3",
+      "title": "ENHANCED REGISTRATION REQUIREMENTS",
+      "children": [
+        {
+          "id": "3.1",
+          "title": "Zone-C Advisor Registration",
+          "children": []
+        },
+        {
+          "id": "3.2",
+          "title": "Multi-Zone Operations",
+          "children": []
+        },
+        {
+          "id": "3.3",
+          "title": "Registration Renewal",
+          "children": []
+        }
+      ]
+    },
+    "4": {
+      "id": "4",
+      "title": "ENHANCED DISCLOSURE OBLIGATIONS",
+      "children": [
+        {
+          "id": "4.1",
+          "title": "Zone-C Risk Disclosure",
+          "children": []
+        },
+        {
+          "id": "4.2",
+          "title": "Ownership Transparency",
+          "children": []
+        },
+        {
+          "id": "4.3",
+          "title": "Performance Reporting",
+          "children": []
+        }
+      ]
+    },
+    "5": {
+      "id": "5",
+      "title": "INSURANCE AND CAPITAL REQUIREMENTS",
+      "children": [
+        {
+          "id": "5.1",
+          "title": "Enhanced Professional Liability",
+          "children": []
+        },
+        {
+          "id": "5.2",
+          "title": "Capital Requirements",
+          "children": []
+        },
+        {
+          "id": "5.3",
+          "title": "Fidelity Bond for Zone-C Assets",
+          "children": []
+        }
+      ]
+    },
+    "6": {
+      "id": "6",
+      "title": "TRANSACTION RESTRICTIONS AND MONITORING",
+      "children": [
+        {
+          "id": "6.1",
+          "title": "Pre-Transaction Approval",
+          "children": []
+        },
+        {
+          "id": "6.2",
+          "title": "Prohibited Transactions",
+          "children": []
+        },
+        {
+          "id": "6.3",
+          "title": "Transaction Monitoring",
+          "children": []
+        }
+      ]
+    },
+    "7": {
+      "id": "7",
+      "title": "EXEMPTIONS AND WAIVERS",
+      "children": [
+        {
+          "id": "7.1",
+          "title": "Small Investor Exemption",
+          "children": []
+        },
+        {
+          "id": "7.2",
+          "title": "Institutional Investor Exemption",
+          "children": []
+        },
+        {
+          "id": "7.3",
+          "title": "Application Process",
+          "children": []
+        }
+      ]
+    },
+    "8": {
+      "id": "8",
+      "title": "SPECIAL INVESTOR PROTECTIONS",
+      "children": []
+    },
+    "9": {
+      "id": "9",
+      "title": "REPORTING REQUIREMENTS",
+      "children": [
+        {
+          "id": "9.1",
+          "title": "Quarterly Zone-C Reports",
+          "children": []
+        },
+        {
+          "id": "9.2",
+          "title": "Annual Certifications",
+          "children": []
+        },
+        {
+          "id": "9.3",
+          "title": "Event Reporting",
+          "children": []
+        }
+      ]
+    },
+    "10": {
+      "id": "10",
+      "title": "CONCENTRATION AND DIVERSIFICATION LIMITS",
+      "children": [
+        {
+          "id": "10.1",
+          "title": "Geographic Concentration",
+          "children": []
+        },
+        {
+          "id": "10.2",
+          "title": "Single Issuer Limits",
+          "children": []
+        },
+        {
+          "id": "10.3",
+          "title": "Counterparty Exposure",
+          "children": []
+        },
+        {
+          "id": "10.4",
+          "title": "Dynamic Limits During Stress Periods",
+          "children": []
+        }
+      ]
+    },
+    "11": {
+      "id": "11",
+      "title": "BOOKS AND RECORDS",
+      "children": [
+        {
+          "id": "11.1",
+          "title": "Separate Recordkeeping",
+          "children": []
+        },
+        {
+          "id": "11.2",
+          "title": "Enhanced Documentation",
+          "children": []
+        },
+        {
+          "id": "11.3",
+          "title": "Retention Periods",
+          "children": []
+        }
+      ]
+    },
+    "12": {
+      "id": "12",
+      "title": "PRESIDENTIAL CERTIFICATION REQUIREMENTS",
+      "children": [
+        {
+          "id": "12.1",
+          "title": "Effective Date Dependency",
+          "children": []
+        },
+        {
+          "id": "12.2",
+          "title": "Certification Monitoring",
+          "children": []
+        },
+        {
+          "id": "12.3",
+          "title": "Pre-Certification Activities",
+          "children": []
+        }
+      ]
+    },
+    "13": {
+      "id": "13",
+      "title": "CUSTODY AND SAFEKEEPING",
+      "children": [
+        {
+          "id": "13.1",
+          "title": "Qualified Custodians",
+          "children": []
+        },
+        {
+          "id": "13.2",
+          "title": "Account Statements",
+          "children": []
+        },
+        {
+          "id": "13.3",
+          "title": "Custody Agreement Terms",
+          "children": []
+        }
+      ]
+    },
+    "14": {
+      "id": "14",
+      "title": "CONFLICTS OF INTEREST - ZONE-C SPECIFIC",
+      "children": [
+        {
+          "id": "14.1",
+          "title": "Zone-C Advisor Conflicts",
+          "children": []
+        },
+        {
+          "id": "14.2",
+          "title": "Cross-Border Conflicts",
+          "children": []
+        },
+        {
+          "id": "14.3",
+          "title": "Proprietary Product Restrictions",
+          "children": []
+        }
+      ]
+    },
+    "15": {
+      "id": "15",
+      "title": "EXAMINATIONS AND ENFORCEMENT",
+      "children": [
+        {
+          "id": "15.1",
+          "title": "Examination Frequency",
+          "children": []
+        },
+        {
+          "id": "15.2",
+          "title": "Examination Scope",
+          "children": []
+        },
+        {
+          "id": "15.3",
+          "title": "Penalties for Violations",
+          "children": []
+        },
+        {
+          "id": "15.4",
+          "title": "Escalating Penalties",
+          "children": []
+        }
+      ]
+    },
+    "16": {
+      "id": "16",
+      "title": "CROSS-BORDER COOPERATION",
+      "children": [
+        {
+          "id": "16.1",
+          "title": "Information Sharing",
+          "children": []
+        },
+        {
+          "id": "16.2",
+          "title": "Mutual Recognition",
+          "children": []
+        },
+        {
+          "id": "16.3",
+          "title": "Enforcement Cooperation",
+          "children": []
+        }
+      ]
+    }
+  },
+  "orphan_content": [
+    {
+      "content": "﻿ZONE-C PORTFOLIO PROTECTION PROTOCOL (ZCPP)\nRegulatory Framework for Enhanced Investor Safeguards Version 2.1\nEffective: July 1, 2096 (45 days after Presidential Certification per Proclamation 2096-012)\nIssued by: International Financial Oversight Commission (IFOC) - Zone-C Division\n________________\n\n\nSECTION 1: AUTHORITY AND PURPOSE\n1.1 Statutory Authority\nThis Protocol is issued pursuant to the Global Financial Services Advisory Framework (GFSAF) and Presidential Proclamation 2096-012 establishing enhanced protections for investors with substantial asset holdings in Zone-C.\n1.2 Purpose\nTo establish comprehensive investor protection standards, disclosure requirements, and operational controls for financial activities involving Zone-C territories, assets, or advisors.\n1.3 Relationship to GFSAF\nThis Protocol supplements and does not replace requirements under GFSAF. Where requirements conflict, the more stringent provision applies.\n________________\n\n\nSECTION 2: SCOPE AND APPLICABILITY\n2.1 Covered Entities\nThis Protocol applies to:\na. All Zone-C Advisors as defined in GFSAF Topic 1.2(d)\nb. Financial Institutions with Zone-C clients\nc. Financial Institutions with 20+ years of operation serving Zone-C markets\nd. Investment vehicles domiciled in Zone-C territories\n2.2 Zone-C Client Definition\nA \"Zone-C Client\" means any investor who:\na. Is domiciled in Zone-C\nb. Holds assets located in Zone-C exceeding $500,000\nc. Engages in regular transactions involving Zone-C Advisors\nd. Maintains substantial operations in Zone-C per Section 8\n2.3 Exemptions\nSee Section 7 for available exemptions. Note that Section 8(a) exempts certain investors from Section 12 requirements, but Section 12(f) states that Section 8(a) exemption doesn't apply to subsection 12(f).\n________________\n\n\nSECTION 3: ENHANCED REGISTRATION REQUIREMENTS\n3.1 Zone-C Advisor Registration\nIn addition to GFSAF Topic 2 requirements, Zone-C Advisors must:\na. Complete specialized Zone-C Markets training (40 hours)\nb. Pass Zone-C Advisor Examination (minimum 80% score)\nc. Maintain additional insurance per Section 5\nd. Submit to enhanced background checks\n3.2 Multi-Zone Operations\nFinancial Institutions operating in Zone-C and other zones must:\na. Designate separate Zone-C compliance officer\nb. Maintain separate books and records per Section 11\nc. File Zone-C Supplement to Form ADV (Form ADV-ZC)\nd. Update registrations within 30 days of material changes\n3.3 Registration Renewal\nZone-C registrations expire:\na. Annually on June 30th\nb. Upon termination of Presidential Certification (see Section 12)\nc. Upon revocation for cause\nd. If insurance lapses per Section 5\n________________\n\n\nSECTION 4: ENHANCED DISCLOSURE OBLIGATIONS\n4.1 Zone-C Risk Disclosure\nBefore accepting Zone-C Clients, provide written disclosure of:\na. Political and economic risks specific to Zone-C\nb. Currency exchange risks and controls\nc. Repatriation restrictions, if any\nd. Regulatory framework differences\ne. Benefit X availability and limitations per GFSAF Topic 27\n4.2 Ownership Transparency\nFor all Zone-C Advisors and investment vehicles:\na. Disclose all beneficial owners per GFSAF Topic 31\nb. Include Zone-C Advisors' affiliations and relationships\nc. Identify any government ownership interests\nd. Update disclosures quarterly\n4.3 Performance Reporting\nZone-C Client performance reports must include:\na. Returns in both local and investor's base currency\nb. Zone-C-specific risk metrics\nc. Comparison to Zone-C benchmark indices\nd. Currency hedging effects, if applicable\n________________\n\n\nSECTION 5: INSURANCE AND CAPITAL REQUIREMENTS\n5.1 Enhanced Professional Liability\nZone-C Advisors must maintain:\na. Minimum $5 million per occurrence coverage\nb. Aggregate $10 million annual coverage\nc. Coverage specifically including Zone-C operations\nd. Policy issued by insurer rated A- or better\n5.2 Capital Requirements\nFinancial Institutions with Zone-C operations must maintain:\na. Minimum net capital of $500,000, OR\nb. Bonded for $1 million\nc. Capital must be held in unrestricted accounts\nd. Quarterly certification of capital adequacy\n5.3 Fidelity Bond for Zone-C Assets\nWhen holding custody of Zone-C Client assets:\na. Minimum bond $500,000 or 5% of Zone-C AUM (whichever greater)\nb. Bond must specifically cover Zone-C operations\nc. Claims procedures disclosed to clients\n________________\n\n\nSECTION 6: TRANSACTION RESTRICTIONS AND MONITORING\n6.1 Pre-Transaction Approval\nCertain transactions require pre-approval from compliance officer:\na. Single transactions exceeding $100,000\nb. Transactions with Zone-C Advisors\nc. Transfers to/from Zone-C accounts\nd. Investments in Zone-C-domiciled vehicles\n6.2 Prohibited Transactions\nZone-C Advisors shall not:\na. Execute transactions with sanctioned Zone-C entities\nb. Commingle Zone-C and non-Zone-C client assets\nc. Use Zone-C client assets for firm purposes\nd. Execute transactions violating Section 10 concentration limits\n6.3 Transaction Monitoring\nReal-time monitoring systems must flag:\na. Unusual transaction patterns\nb. Rapid asset movements\nc. Transactions near regulatory limits\nd. Transactions with high-risk counterparties\n________________\n\n\nSECTION 7: EXEMPTIONS AND WAIVERS\n7.1 Small Investor Exemption\nInvestors with Zone-C assets below $100,000 may be exempt from:\na. Enhanced disclosure requirements of Section 4.1\nb. Certain reporting requirements of Section 9\nc. Specific monitoring under Section 6.3\n7.2 Institutional Investor Exemption\nQualified Institutional Investors may seek exemption from:\na. Risk disclosure requirements (if signed waiver obtained)\nb. Certain concentration limits in Section 10\nc. Frequency of reporting in Section 9\n7.3 Application Process\nTo request exemption:\na. File Form ZC-EX with IFOC Zone-C Division\nb. Provide justification for exemption request\nc. Demonstrate alternative controls in place\nd. Receive written approval before relying on exemption\n________________\n\n\nSECTION 8: SPECIAL INVESTOR PROTECTIONS\n8(a) Benefit X Eligibility\nStudents with 20+ years of investing experience in Zone-C markets are entitled to Benefit X, which includes:\na. Reduced transaction fees (maximum 1% vs standard 2%)\nb. Priority access to Zone-C investment opportunities\nc. Enhanced customer service and reporting\nd. Exemption from certain restrictions in Section 12\nNote: Per GFSAF Topic 27, Benefit X is optional for all Students in general markets, but mandatory for Zone-C operations.\n8(b) Benefit X Documentation\nTo receive Benefit X:\na. Provide proof of 20+ years Zone-C investing experience\nb. Submit certification on Form BX-APP\nc. Meet minimum asset threshold of $250,000 in Zone-C\nd. Maintain good standing (no violations in past 5 years)\n8(c) Benefit X Termination\nBenefit X status terminates if:\na. Investor violates Protocol requirements\nb. False statements on application discovered\nc. Asset levels fall below threshold for 6 consecutive months\nd. Investor requests termination in writing\n________________\n\n\nSECTION 9: REPORTING REQUIREMENTS\n9.1 Quarterly Zone-C Reports\nFinancial Institutions must file:\na. Form ZC-Q within 30 days of quarter end\nb. Summary of Zone-C client activity\nc. Changes in Zone-C Advisor relationships\nd. Material incidents or violations\n9.2 Annual Certifications\nZone-C Advisors must annually certify:\na. Compliance with all Protocol requirements\nb. Accuracy of disclosures\nc. Adequacy of internal controls\nd. No material unreported violations\n9.3 Event Reporting\nImmediate reporting required for:\na. Loss of Zone-C Advisor status\nb. Regulatory actions by Zone-C authorities\nc. Significant client complaints (>$25,000)\nd. Cybersecurity incidents affecting Zone-C clients\n________________\n\n\nSECTION 10: CONCENTRATION AND DIVERSIFICATION LIMITS\n10.1 Geographic Concentration\nFor Zone-C Clients, maximum portfolio allocation to Zone-C assets:\na. 40% for diversified portfolios\nb. 60% for Zone-C focused strategies (with written consent)\nc. 75% for institutional investors with exemption\nd. Subject to adjustment per Section 10.4\n10.2 Single Issuer Limits\nNo single Zone-C issuer may exceed:\na. 10% of client's Zone-C allocation\nb. 15% with written acknowledgment of concentration risk\nc. 25% for institutional investors with exemption\n10.3 Counterparty Exposure\nMaximum exposure to any single Zone-C financial counterparty:\na. 20% of client's Zone-C assets\nb. 30% if counterparty maintains minimum credit rating\nc. Reduced limits during periods of market stress per Section 10.4\n10.4 Dynamic Limits During Stress Periods\nWhen Zone-C Volatility Index exceeds 30:\na. All concentration limits reduced by 25%\nb. New investments in Zone-C require compliance officer approval\nc. Enhanced monitoring per Section 6.3 activated\nd. Additional client communications required\n________________\n\n\nSECTION 11: BOOKS AND RECORDS\n11.1 Separate Recordkeeping\nZone-C operations require:\na. Separate ledgers for Zone-C transactions\nb. Distinct client account coding\nc. Independent reconciliation processes\nd. Segregated document storage\n11.2 Enhanced Documentation\nMaintain records of:\na. All Zone-C Advisor communications\nb. Transaction pre-approvals per Section 6.1\nc. Exemption applications and approvals\nd. Benefit X eligibility determinations\n11.3 Retention Periods\nZone-C records must be retained:\na. Minimum 10 years (vs 7 years under GFSAF Topic 20)\nb. Indefinitely for Benefit X applications\nc. Indefinitely for exemption approvals\nd. Per IFOC directive for specific matters\n________________\n\n\nSECTION 12: PRESIDENTIAL CERTIFICATION REQUIREMENTS\n12.1 Effective Date Dependency\nThis Protocol's effectiveness is contingent upon Presidential Certification per Proclamation 2096-012. Specifically:\na. Protocol effective 45 days after Presidential Certification\nb. If certification not issued, Protocol remains in pending status\nc. Provisional compliance permitted pending certification\nd. Full compliance required within 30 days of effectiveness\n12.2 Certification Monitoring\nIFOC shall:\na. Monitor status of Presidential Certification\nb. Notify all registrants upon certification\nc. Publish effective date on IFOC website\nd. Accept compliance plans prior to effectiveness\n12.3 Pre-Certification Activities\nBefore Presidential Certification:\na. Registrations may be submitted\nb. Training may be completed\nc. Insurance may be arranged\nd. No enforcement actions for non-compliance\n12(f) Section 8(a) Exemption Limitation\nNotwithstanding the Benefit X exemption provisions in Section 8(a), the exemption does NOT apply to subsection 12(f) requirements below:\n12(f)(i) Presidential Certification Monitoring\nAll investors claiming Benefit X under Section 8(a) must:\na. Actively monitor Presidential Certification status\nb. Adjust strategies upon certification\nc. File supplemental reports within 45 days of certification\nd. Comply with Section 12 even if otherwise exempt\n12(f)(ii) Exemption Limitations Notice\nFinancial Institutions must notify all Benefit X recipients that:\na. Section 8(a) exemption does not waive Section 12(f) obligations\nb. Presidential Certification creates new compliance duties\nc. Failure to comply results in immediate Benefit X termination\nd. Retroactive compliance may be required\n________________\n\n\nSECTION 13: CUSTODY AND SAFEKEEPING\n13.1 Qualified Custodians\nZone-C Client assets must be held by:\na. Custodians approved for Zone-C operations\nb. Meeting minimum capital requirements\nc. Subject to regular Zone-C regulatory examinations\nd. Maintaining segregated account structures\n13.2 Account Statements\nZone-C Clients must receive:\na. Monthly statements (vs quarterly under GFSAF Topic 11)\nb. Real-time online access to accounts\nc. Transaction confirmations within 24 hours\nd. Annual independent verification of holdings\n13.3 Custody Agreement Terms\nCustody agreements must include:\na. Explicit Zone-C asset identification\nb. Repatriation procedures\nc. Currency conversion protocols\nd. Dispute resolution mechanisms\n________________\n\n\nSECTION 14: CONFLICTS OF INTEREST - ZONE-C SPECIFIC\n14.1 Zone-C Advisor Conflicts\nMust disclose and manage:\na. Personal investments in Zone-C\nb. Relationships with Zone-C financial institutions\nc. Compensation from Zone-C entities\nd. Family members employed in Zone-C financial sector\n14.2 Cross-Border Conflicts\nWhen advising on Zone-C and other markets:\na. Disclose any preferential treatment of Zone-C investments\nb. Explain currency hedging strategies\nc. Identify any Zone-C government connections\nd. Provide comparative fee structures\n14.3 Proprietary Product Restrictions\nZone-C Advisors may not recommend proprietary Zone-C products unless:\na. Disclosed as proprietary\nb. Compared to non-proprietary alternatives\nc. Client acknowledges potential conflict\nd. Recommendation justified in writing\n________________\n\n\nSECTION 15: EXAMINATIONS AND ENFORCEMENT\n15.1 Examination Frequency\nZone-C Advisors subject to:\na. Annual examinations by IFOC\nb. Surprise examinations without notice\nc. Coordinated examinations with Zone-C regulators\nd. Special examinations upon complaint or trigger event\n15.2 Examination Scope\nExaminations include review of:\na. Compliance with this Protocol\nb. GFSAF Topic compliance\nc. Accuracy of disclosures\nd. Client file reviews (minimum 20% sample)\ne. Transaction testing\n15.3 Penalties for Violations\nViolations may result in:\na. Monetary penalties up to $1 million per violation\nb. Suspension of Zone-C Advisor status\nc. Mandatory remediation and monitoring\nd. Referral for criminal prosecution if warranted\n15.4 Escalating Penalties\nRepeat violations subject to:\na. Double penalties for second violation within 3 years\nb. Triple penalties for third violation\nc. Permanent bar for fourth violation\nd. Enhanced monitoring for all violations\n________________\n\n\nSECTION 16: CROSS-BORDER COOPERATION\n16.1 Information Sharing\nIFOC may share information with:\na. Zone-C regulatory authorities\nb. Other international regulators\nc. Law enforcement agencies\nd. Self-regulatory organizations\n16.2 Mutual Recognition\nZone-C Advisor status may be recognized in other jurisdictions if:\na. Reciprocal agreement exists\nb. Substantially equivalent standards maintained\nc. Information sharing protocols established\nd. IFOC approves mutual recognition\n16.3 Enforcement Cooperation\nIFOC shall cooperate with Zone-C authorities in:\na. Joint investigations\nb. Enforcement actions\nc. Asset freezes and repatriation\nd. Sanctions implementation\n________________\n\n\nAPPENDIX A: ZONE-C ADVISOR EXAMINATION TOPICS\nExamination covers:\n1. Zone-C market structure and participants\n\n2. Zone-C regulatory framework\n\n3. Currency exchange and controls\n\n4. Political risk assessment\n\n5. Cross-border transaction mechanics\n\n6. Taxation of Zone-C investments\n\n7. Repatriation procedures\n\n8. Ethics and professional conduct\n\nPassing Score: 80% (vs 75% for general GFSAF examination)\n________________\n\n\nAPPENDIX B: DEFINED TERMS\n\"Benefit X\": Enhanced investor benefits program for experienced Zone-C investors per Section 8(a), providing reduced fees, priority access, and exemptions from certain restrictions (except Section 12(f) limitations).\n\"Presidential Certification\": Formal certification issued by relevant executive authority authorizing full implementation of this Protocol, as referenced in Proclamation 2096-012.\n\"Students\": [Context suggests this means \"investors\" or \"market participants\" but term used inconsistently - appears in Section 8(a) and GFSAF Topic 27 with unclear definition].\n\"Substantial Asset Holdings in Zone-C\": Asset holdings in Zone-C exceeding $500,000 OR representing more than 30% of investor's total portfolio.\n\"Substantial Operations in Zone-C\": Maintaining:\n   * Physical office presence in Zone-C, OR\n   * 5+ employees dedicated to Zone-C operations, OR\n   * 30%+ of revenue from Zone-C clients, OR\n   * Regular (weekly) trading activity in Zone-C markets\n\"Zone-C Volatility Index\": Proprietary index calculated by IFOC measuring Zone-C market volatility on scale of 0-100.\n________________\n\n\nAPPENDIX C: FORMS AND SCHEDULES\nForm ADV-ZC: Zone-C Supplement to Form ADV\nForm ZC-Q: Quarterly Zone-C Operations Report\nForm ZC-EX: Zone-C Exemption Application\nForm BX-APP: Benefit X Application\n________________\n\n\nAPPENDIX D: FEE SCHEDULE\nZone-C Advisor Registration: $10,000 initial, $5,000 annual renewal\nForm ADV-ZC Amendment: $750\nExemption Application Review: $2,500\nExamination Fee: $5,000 per examination\nLate Filing Penalty: $2,500 + $100 per day\n________________\n\n\nREGULATORY NOTES AND INTERPRETATIONS\n   1. Effective Date Complexity: This Protocol's effective date is 45 days after Presidential Certification (Section 12). As of publication date, Presidential Certification has NOT been issued. Therefore, the Protocol is currently in \"pending\" status with no determinable effective date.\n\n   2. Circular Exemption Logic: Section 8(a) exempts certain Students from Section 12, but Section 12(f) explicitly states that Section 8(a) exemption does not apply to Section 12(f). This creates a partial self-exemption that requires careful navigation.\n\n   3. Benefit X Contradiction: GFSAF Topic 27.3 states \"Benefit X is optional for all Students.\" However, Section 8(a) of this Protocol indicates Benefit X is available (and arguably mandatory) for Zone-C operations with 20+ years experience. These provisions may conflict.\n\n   4. Term Inconsistency: The term \"Students\" appears in Section 8(a) and GFSAF Topic 27 but is never formally defined. Context suggests it may mean \"investors,\" \"clients,\" or \"market participants,\" but this ambiguity creates interpretive challenges.\n\n   5. Undefined Geographic Term: Throughout this document, \"Zone-C\" is referenced extensively, but neither this Protocol nor the GFSAF define the geographic boundaries or characteristics of Zone-C. Practitioners should seek clarification from IFOC.\n\n   6. Substantial Operations Standard: Section 8 requires \"substantial operations in Zone-C,\" and Appendix B provides definition, but the definition itself uses the qualitative term \"substantial\" in describing asset holdings, creating circular definitional issues.\n\n________________\n\n\nCOMPLIANCE CHECKLIST FOR ZONE-C ADVISORS\n☐ Complete GFSAF registration (Topic 2)\n☐ Complete Zone-C Advisor specialized training (40 hours)\n☐ Pass Zone-C Advisor Examination (80%+ score)\n☐ Obtain enhanced professional liability insurance ($5M+ coverage)\n☐ Maintain minimum capital ($500K) or bonding ($1M)\n☐ File Form ADV-ZC supplement\n☐ Designate Zone-C compliance officer\n☐ Implement separate books and records system\n☐ Establish pre-transaction approval process\n☐ Implement real-time monitoring systems\n☐ Prepare Zone-C risk disclosure documents\n☐ Monitor Presidential Certification status\n☐ Prepare 45-day compliance implementation plan\n☐ File quarterly Form ZC-Q reports\n☐ Submit annual certifications\n☐ Maintain 10-year record retention\n☐ Update beneficial ownership disclosures quarterly\n________________\n\n\nEND OF DOCUMENT\nVersion 2.1\nPublished: May 15, 2096",
+      "start": 0,
+      "end": 18950,
+      "reason": "No topics found"
+    }
+  ]
+}

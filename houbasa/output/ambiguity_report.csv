@@ -1,0 +1,28 @@
+ID,Type,Severity,Description,Affected Topics,Suggested Resolution,Status
+1,broken_reference,high,"Topic 2.1 references non-existent Topic 1.2(d)
+Context: Covered Entities This Protocol applies to: a. All Zone-C Advisors as defined in GFSAF Topic 1.2(d) b...","2.1, 1.2(d)","Options: 1) Topic 1.2(d) may be mislabeled, 2) Create placeholder for missing topic, 3) Update reference in Topic 2.1",Open
+2,broken_reference,high,"Topic 4.1 references non-existent Topic 27
+Context: restrictions, if any d. Regulatory framework differences e. Benefit X availability and limitations p...","4.1, 27","Options: 1) Topic 27 may be mislabeled, 2) Create placeholder for missing topic, 3) Update reference in Topic 4.1",Open
+3,broken_reference,high,"Topic 4.2 references non-existent Topic 31
+Context: hip Transparency For all Zone-C Advisors and investment vehicles: a. Disclose all beneficial owners ...","4.2, 31","Options: 1) Topic 31 may be mislabeled, 2) Create placeholder for missing topic, 3) Update reference in Topic 4.2",Open
+4,broken_reference,high,"Topic 8 references non-existent Topic 27
+Context: Enhanced customer service and reporting d. Exemption from certain restrictions in Section 12 Note: P...","8, 27","Options: 1) Topic 27 may be mislabeled, 2) Create placeholder for missing topic, 3) Update reference in Topic 8",Open
+5,broken_reference,high,"Topic 11.3 references non-existent Topic 20
+Context: Retention Periods Zone-C records must be retained: a. Minimum 10 years (vs 7 years under GFSAF Topic...","11.3, 20","Options: 1) Topic 20 may be mislabeled, 2) Create placeholder for missing topic, 3) Update reference in Topic 11.3",Open
+6,broken_reference,high,"Topic 12.3 references non-existent Topic 8(a)
+Context: mpliance 12(f) Section 8(a) Exemption Limitation Notwithstanding the Benefit X exemption provisions ...","12.3, 8(a)","Options: 1) Topic 8(a) may be mislabeled, 2) Create placeholder for missing topic, 3) Update reference in Topic 12.3",Open
+7,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 1 branch: decimal, numeric","1, 1.1, 1.2, 1.3",Standardize numbering scheme throughout the branch,Open
+8,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 2 branch: decimal, numeric","2, 2.1, 2.2, 2.3",Standardize numbering scheme throughout the branch,Open
+9,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 3 branch: decimal, numeric","3, 3.1, 3.2, 3.3",Standardize numbering scheme throughout the branch,Open
+10,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 4 branch: decimal, numeric","4, 4.1, 4.2, 4.3",Standardize numbering scheme throughout the branch,Open
+11,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 5 branch: decimal, numeric","5, 5.1, 5.2, 5.3",Standardize numbering scheme throughout the branch,Open
+12,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 6 branch: decimal, numeric","6, 6.1, 6.2, 6.3",Standardize numbering scheme throughout the branch,Open
+13,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 7 branch: decimal, numeric","7, 7.1, 7.2, 7.3",Standardize numbering scheme throughout the branch,Open
+14,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 9 branch: decimal, numeric","9, 9.1, 9.2, 9.3",Standardize numbering scheme throughout the branch,Open
+15,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 10 branch: decimal, numeric","10, 10.1, 10.2, 10.3, 10.4",Standardize numbering scheme throughout the branch,Open
+16,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 11 branch: decimal, numeric","11, 11.1, 11.2, 11.3",Standardize numbering scheme throughout the branch,Open
+17,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 12 branch: decimal, numeric","12, 12.1, 12.2, 12.3",Standardize numbering scheme throughout the branch,Open
+18,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 13 branch: decimal, numeric","13, 13.1, 13.2, 13.3",Standardize numbering scheme throughout the branch,Open
+19,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 14 branch: decimal, numeric","14, 14.1, 14.2, 14.3",Standardize numbering scheme throughout the branch,Open
+20,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 15 branch: decimal, numeric","15, 15.1, 15.2, 15.3, 15.4",Standardize numbering scheme throughout the branch,Open
+21,inconsistent_numbering,medium,"Mixed numbering styles detected in Topic 16 branch: decimal, numeric","16, 16.1, 16.2, 16.3",Standardize numbering scheme throughout the branch,Open

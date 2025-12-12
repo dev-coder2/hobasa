@@ -13,8 +13,8 @@ ENV/
 .venv
 
 # Output files
-output/
-*.log
+#output/
+#*.log
 
 # IDE
 .vscode/
