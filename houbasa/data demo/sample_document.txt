@@ -1,0 +1,117 @@
+Topic 1: Introduction to Document Structure
+
+This is the introductory topic that explains the overall document structure and purpose.
+
+Topic 1.1: Document Overview
+
+The document contains multiple topics organized hierarchically.
+
+Topic 1.2: Scope and Objectives
+
+This section outlines the scope and key objectives.
+
+Topic 2: Main Content Section
+
+This is the main content area with various subtopics.
+
+Topic 2.1: First Subtopic
+
+Details about the first subtopic.
+
+Topic 2.1.a: Detailed Point A
+
+Specific details about point A. This refers to Topic 1 for background information.
+
+Topic 2.1.b: Detailed Point B
+
+Specific details about point B. See Topic 2.3 for related information.
+
+Topic 2.2: Second Subtopic
+
+Details about the second subtopic. As mentioned in Topic 1.1, this builds on the overview.
+
+Topic 2.3: Third Subtopic
+
+Details about the third subtopic. This will be discussed further in Topic 5.
+
+Topic 3: Cross-Reference Examples
+
+This topic demonstrates various cross-reference patterns.
+
+Topic 3.1: Forward References
+
+This content references Topic 5.2 which appears later in the document.
+
+Topic 3.2: Backward References
+
+As stated in Topic 2.1, we continue the discussion here.
+
+Topic 4: Complex Hierarchies
+
+This section demonstrates complex hierarchical relationships.
+
+Topic 4.1: Level One
+
+First level content.
+
+Topic 4.1.1: Level Two
+
+Second level content.
+
+Topic 4.1.1.a: Level Three
+
+Third level content with detailed information.
+
+Topic 4.2: Parallel Branch
+
+Another main branch of Topic 4.
+
+Topic 5: Advanced Topics
+
+Advanced content area.
+
+Topic 5.1: Advanced Concept One
+
+Detailed explanation of concept one.
+
+Topic 5.2: Advanced Concept Two
+
+This was referenced earlier in Topic 3.1. Here are the details.
+
+Topic 5.3: Advanced Concept Three
+
+Additional advanced concepts. Note: Topic 5.2 should be reviewed first.
+
+Topic 6: Special Cases
+
+This section handles special scenarios.
+
+Topic 6.1: Edge Cases
+
+Discussion of edge cases and exceptions.
+
+Topic 6.2: Missing Reference Example
+
+This topic references Topic 6.2.1 which doesn't exist, demonstrating the hidden trap scenario.
+
+Topic 6.3: Resolution Strategies
+
+Strategies for handling the issues mentioned in Topic 6.1 and Topic 6.2.
+
+Topic 7: Appendices
+
+Additional reference material.
+
+Topic 7.1: Glossary
+
+Key terms and definitions. See Topic 1 for context.
+
+Topic 7.2: References
+
+External references and citations.
+
+Some orphan content that isn't clearly part of any specific topic but provides additional context and information.
+
+Topic 8: Conclusion
+
+Final remarks and summary. This modifies Topic 2 with updated information.
